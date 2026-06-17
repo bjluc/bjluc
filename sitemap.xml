@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://bjluc.co.uk/</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bjluc.co.uk/assets/images/header-image-2000x1125.jpg</image:loc>
+      <image:title>French chef catering by Bernard Jean-Luc Audemard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bjluc.co.uk/assets/images/chef-with-beef-stroganov.jpg</image:loc>
+      <image:title>Bernard Jean-Luc Audemard, French Chef in London</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TUGUllvQtsQ/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>How I Cook Spanish Paella — Chef's Master Class</video:title>
+      <video:description>French chef Bernard Jean-Luc Audemard demonstrates how to cook an authentic Spanish paella from scratch.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/TUGUllvQtsQ</video:player_loc>
+      <video:publisher>Bernard Audemard</video:publisher>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+</urlset>
